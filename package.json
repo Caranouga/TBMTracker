@@ -1,0 +1,9 @@
+{
+  "name": "TBMTracker",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "repository": "https://github.com/Caranouga/TBMTracker/edit/main/LICENSE",
+  "author": "Caranouga <malonepayet@gmail.com>",
+  "license": "MIT",
+  "private": false
+}
